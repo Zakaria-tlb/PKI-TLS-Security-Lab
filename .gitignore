@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+*.key
+*.pfx
+*.p12
+*.jks
+*.pem
+!preuves/prototype/*.pem
+*.crt
+*.srl
+*.pcap*
+.env*
+resultats/
+~$*
+tests/ui.js

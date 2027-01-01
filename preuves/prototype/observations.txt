@@ -1,0 +1,13 @@
+ca | CN=CA-LAB-ROOT | émetteur CN=CA-LAB-ROOT
+  2026-12-23 08:24:20+00:00 au 2027-12-23 08:24:20+00:00
+  SHA-256 5d:0b:dd:c7:03:d6:9f:27:1c:9f:81:64:29:3d:9c:7b:4f:88:c5:af:7c:a6:f9:95:28:f3:73:95:38:ec:4f:d0
+serveur | CN=site.test | émetteur CN=CA-LAB-ROOT
+  2026-12-26 08:19:20+00:00 au 2027-03-25 08:24:20+00:00
+  SHA-256 06:5f:12:d8:f6:84:1e:86:3a:f7:d4:d3:3b:0a:45:34:bf:18:3c:39:c3:cc:1b:64:41:dc:18:99:48:5d:f6:cb
+expire | CN=site.test | émetteur CN=CA-LAB-ROOT
+  2026-12-24 08:24:20+00:00 au 2026-12-25 08:24:20+00:00
+  SHA-256 0e:67:66:1f:ae:fd:a1:26:11:ee:e0:7e:89:45:af:10:a0:e4:89:c0:65:bb:76:3b:06:0c:15:5e:a5:15:87:fa
+[OK] T1 - certificat valide : HTTP 200 | TLSv1.3 | TLS_AES_256_GCM_SHA384
+[OK] T2 - CA inconnue : refus attendu (20) | unable to get local issuer certificate
+[OK] T3 - nom incorrect : refus attendu (62) | Hostname mismatch, certificate is not valid for 'autre.test'.
+[OK] T4 - certificat expiré : refus attendu (10) | certificate has expired

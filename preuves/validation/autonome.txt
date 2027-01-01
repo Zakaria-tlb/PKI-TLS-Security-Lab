@@ -1,0 +1,20 @@
+2027-01-01T14:18:50.614958+00:00
+CRL du laboratoire : <temp>/labo.crl.pem
+Numéro de série révoqué : 56FA6FF2C05CF995B1578C3001343B12A91EE572
+Validité de la liste : 7 jours. Ne distribuer que dans le laboratoire.
+
+127.0.0.1 · TLSv1.3 · 7 octets
+Message reçu : 'Bonjour'
+SHA-256 : 9172e8eec99f144f72eca9a568759580edadb2cfd154857f07e657569493bc44
+127.0.0.1 - - [01/Jan/2027 14:18:49] "POST /message HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 14:18:49] "POST /test/valide HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 14:18:49] "POST /test/inconnue HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 14:18:49] "POST /test/ip HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 14:18:49] "POST /test/expire HTTP/1.1" 200 -
+127.0.0.1 - - [01/Jan/2027 14:18:49] "POST /test/crl HTTP/1.1" 200 -
+valide HTTP 200
+inconnue Refus TLS
+ip Refus TLS
+expire Certificat expiré · simulation
+crl Certificat révoqué
+OK - démonstration autonome
